@@ -6,6 +6,7 @@
 * [#15](https://github.com/dblock/rubocop-exception_messages/issues/15): Add `ExceptionMessages/RequireMessage` cop that flags a bare `raise SomeError` with no message, with an `AllowedExceptions` allowlist that defaults to `NotImplementedError` - [@dblock](https://github.com/dblock).
 * [#14](https://github.com/dblock/rubocop-exception_messages/issues/14): Add `ExceptionMessages/NoGenericMessage` cop with configurable character and word limits (defaulting to one word and no minimum character count), plus per-exception `GenericMessages` exact or regular-expression matching - [@dblock](https://github.com/dblock).
 * [#21](https://github.com/dblock/rubocop-exception_messages/pull/21): Extend exception message extraction to support `fail` and `super` forms, including in `ExceptionMessages/NoGenericMessage` - [@dblock](https://github.com/dblock).
+* [#22](https://github.com/dblock/rubocop-exception_messages/pull/22): Update the Lint workflow to Ruby 3.3.14 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.2.0 (2026/09/05)
